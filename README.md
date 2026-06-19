@@ -1,0 +1,2 @@
+# imousetator
+imitate your mouse.
